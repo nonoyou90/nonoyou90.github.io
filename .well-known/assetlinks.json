@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mohamed.sendgo",
+      "sha256_cert_fingerprints": [
+        "B2:DB:84:8E:11:B4:D6:FA:FC:0A:8F:7D:2D:19:D2:21:99:A5:64:D8:2A:C4:2B:8D:18:5C:30:C9:86:CF:53:9C"
+      ]
+    }
+  }
+]
